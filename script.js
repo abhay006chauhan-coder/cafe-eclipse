@@ -1,0 +1,2 @@
+const btn=document.querySelector('.navbtn');const nav=document.querySelector('nav');if(btn&&nav){btn.addEventListener('click',()=>nav.classList.toggle('open'));}
+const form=document.getElementById('orderForm');if(form){form.addEventListener('submit',e=>{e.preventDefault();const item=document.getElementById('item').value;const qty=document.getElementById('qty').value;document.getElementById('formStatus').textContent=`Demo request received: ${qty} × ${item}. No data was sent or stored.`;form.reset();document.getElementById('qty').value=1;});}

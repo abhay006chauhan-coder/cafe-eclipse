@@ -1,0 +1,25 @@
+CS-1 AI CRITIQUE - 5 ISSUES IDENTIFIED AND FIXED
+
+1) Generic / brand-free copy
+Problem: Early AI copy used generic phrases without a clear café identity.
+Fix: Created a consistent SmartServe Café identity, concise tone and clear page purpose.
+
+2) Fictional facts presented as if real
+Problem: AI can invent opening hours, location, prices or menu details and present them confidently.
+Fix: Labelled menu/prices/hours/location as fictional or demo information throughout the prototype.
+
+3) Unsafe allergy certainty
+Problem: AI-generated café copy may imply that an item is safe for a specific allergy without knowing ingredients or cross-contamination.
+Fix: Added explicit allergy notices and directs real customers to trained staff rather than guaranteeing safety.
+
+4) Poor mobile usability
+Problem: Desktop-first AI layouts often squeeze navigation and multi-column content on small screens.
+Fix: Added responsive CSS, collapsible mobile navigation and single-column layouts on smaller screens.
+
+5) Data/privacy risk in order form
+Problem: A generated form may ask for unnecessary personal data or imply that information is securely processed without a backend/privacy design.
+Fix: Uses a demo alias, warns against sensitive data, collects only minimal fields, and clearly states that no data is sent or stored.
+
+6) Accessibility weakness (additional correction)
+Problem: AI-generated pages may omit useful labels, status announcements and keyboard-friendly structure.
+Fix: Added form labels, semantic HTML, an aria-label for navigation control and aria-live status feedback.
